@@ -14,7 +14,7 @@ Source: the [Yelp Open Dataset](https://www.yelp.com/dataset) (business + review
 
 Filtered to hospitality businesses (hotels, restaurants, bars, nightlife, spas, food) in **Philadelphia, Nashville, Tampa, Indianapolis, and Edmonton**.
 
-> **Note:** the raw Yelp JSON files are large and are not included in this repo (see `.gitignore`). Download them from the link above and update the data path at the top of the notebook to run it.
+> **Note:** the raw Yelp JSON files are large and are not included in this repo. Download them from the link above and update the data path at the top of the notebook to run it.
 
 ## Approach
 
@@ -40,10 +40,8 @@ Python · pandas · VADER (vaderSentiment) · matplotlib · seaborn
 
 ```
 yelp-hospitality-sentiment/
-├── FairwAI_challenge.ipynb   # full analysis
-├── reports/figures/          # generated charts
+├── yelp-hospitality-sentiment.ipynb   # full analysis
 ├── requirements.txt
-├── .gitignore
 └── README.md
 ```
 
@@ -52,4 +50,4 @@ yelp-hospitality-sentiment/
 1. Download the [Yelp Open Dataset](https://www.yelp.com/dataset) and place the JSON files in a local data folder.
 2. Update `DATA_PATH` at the top of the notebook.
 3. Install dependencies: `pip install -r requirements.txt`
-4. Run `FairwAI_challenge.ipynb` top to bottom.
+4. Run `yelp-hospitality-sentiment.ipynb` top to bottom.
